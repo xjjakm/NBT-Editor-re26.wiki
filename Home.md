@@ -1,4 +1,4 @@
-# NBT Editor (26.1.x / 26.2 fork)
+# NBT Editor (26.2 fork)
 
 This wiki documents this fork of [NBT Editor](https://github.com/mega12345mega/NBT-Editor) for Minecraft **26.1.x / 26.2** (Fabric). It keeps the original mod's feature set and adds several extras:
 
