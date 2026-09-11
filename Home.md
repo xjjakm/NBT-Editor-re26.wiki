@@ -17,7 +17,7 @@ Refer to this page: [Updating the Client Chest](Updating-the-Client-Chest)
 # NBT Editor Addon Setup
 
 1. Setup a new Fabric mod ([https://fabricmc.net/wiki/tutorial:setup](https://fabricmc.net/wiki/tutorial:setup)) if you don't already have one
-2. Put the dev version of the NBT Editor mod into the `mods` folder (found on the [GitHub releases](https://github.com/xjjakm/NBT-Editor26.1.x/releases) page)
+2. Put the dev version of the NBT Editor mod into the `mods` folder (found on the [GitHub releases](https://github.com/xjjakm/NBT-Editor26.2/releases) page)
 3. Add the mod to the build path
 4. Create a class that implements `NBTEditorAddon`
 5. Add the entrypoint `nbteditor` to your `fabric.mod.json`, pointing to your `NBTEditorAddon` implementation

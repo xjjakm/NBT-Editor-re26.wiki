@@ -40,14 +40,14 @@ Now when navigating to the language file, it will show the second latest commit 
 
 1. You should now have a commit hash:
 > <img width="470" height="222" alt="image" src="https://github.com/user-attachments/assets/2455e843-9a74-4c7e-95a0-9f2a341a8a96" />
-2. Go to this URL to see what changes have been made to `en_us.json` since: `https://github.com/xjjakm/NBT-Editor26.1.x/compare/<COMMIT HASH>..master` (but with your commit hash instead)
+2. Go to this URL to see what changes have been made to `en_us.json` since: `https://github.com/xjjakm/NBT-Editor26.2/compare/<COMMIT HASH>..master` (but with your commit hash instead)
 3. Find `en_us.json` by using `Ctrl + F` or clicking on the `* changed files` link to see the list of files that you can then jump from
 4. Download the latest version of your language file from `master` (in a different tab)
 5. Make all of the changes that have been made to `en_us.json` to your language file (keep in mind some changes may have already been made if they were formatting changes for example) (see guidelines below)
 6. Test it (see below)
 7. Submit it (see below)
 
-If desired, you can compare any two versions of the code to see what was changed when, for example: `https://github.com/xjjakm/NBT-Editor26.1.x/compare/<FROM>..<TO>`
+If desired, you can compare any two versions of the code to see what was changed when, for example: `https://github.com/xjjakm/NBT-Editor26.2/compare/<FROM>..<TO>`
 
 # Guidelines
 
