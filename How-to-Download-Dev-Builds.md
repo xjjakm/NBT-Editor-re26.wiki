@@ -10,14 +10,6 @@ Scroll down to the last commit, and then:
 ***
 ![image](https://github.com/user-attachments/assets/679b8c9e-c070-4c7f-8e39-30a1be0892ef)
 
-## Option 2: Discord
-
-![image](https://github.com/user-attachments/assets/7d571c71-63b9-4412-8610-26b8bfdb9130)
-***
-![image](https://github.com/user-attachments/assets/af511d3d-f635-46ec-bc63-588e0e8e2ced)
-***
-![image](https://github.com/user-attachments/assets/08a04b9d-3ab6-4880-beeb-6dde0a669000)
-
 # Step 2: Download `Artifacts.zip`
 
 ![image](https://github.com/user-attachments/assets/cc6ae268-5fbb-4cd2-839d-33730fc37d79)

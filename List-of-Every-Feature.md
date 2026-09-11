@@ -11,7 +11,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Locked slots: Prevents items from being removed, similar to the creative inventory. This is force-enabled while in survival to prevent accidental item deletion
   * Reload: Reloads the page from its file
   * Clear page: Deletes all items on the specific page (there is a confirm dialog first)
-  * Outdated pages: Refer to [Updating the Client Chest](https://github.com/mega12345mega/NBT-Editor/wiki/Updating-the-Client-Chest)
+  * Outdated pages: Refer to [Updating the Client Chest](Updating-the-Client-Chest)
   * Corrupted pages:
     * When the mod fails to read a page, the page is renamed to `corrupt_page#_time.nbt`, and a warning is displayed in chat
   * Data packs: Items that refer to special additions from a data pack (eg. a custom enchantment) can be saved. When in a world without the special additions, the slot will be locked and highlighted red
@@ -22,7 +22,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Client chest pages are stored in `<game directory>/nbteditor/client_chest/page#.nbt`, where # is the *0-indexed* page number
 * Containers (/open, Ctrl+Space)
   * Allows you to edit the contents of containers like chests and shulker boxes
-  * Refer to [List of Containers](https://github.com/mega12345mega/NBT-Editor/wiki/List-of-Containers) to see all of the supported containers
+  * Refer to [List of Containers](List-of-Containers) to see all of the supported containers
   * There are no restrictions to what can be in what, so you can nest shulker boxes
   * Spawn eggs are treated as containers for armor (the first 4 slots) and hands (the 5th and 6th slot)
     * Horse variations are the saddle (if applicable) followed by armor/carpet (if applicable) followed by chest contents (if applicable)
@@ -36,6 +36,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * HDB (/get hdb [search \<query> | tagsearch \<query> | id \<id> [\<amount>] | all (\<category> | search \<query>) | update])
     * Shows a client side, fabric port of the [HeadDB](https://www.spigotmc.org/resources/headdb.84967/) plugin
     * The features are not kept up to date with the plugin; the code was simply used as a base (however new heads should continue appearing)
+    * This fork also adds the standalone `/headdb` command and its alias `/hdb`, which share the exact same subcommands
   * Help (/get help [nbteditor | clientchest | open | get | factories | textformat])
   * Item (/get item \<item> [\<count>])
   * Lost item (/get lostitem [history])
@@ -99,6 +100,12 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Server + OP
       * Allows you to unbind placed skulls
   * Unbreakable (/factory unbreakable)
+  * Villager (/factory villager)
+    * Server + OP
+      * Opens a villager trade editor for editing the villager's trades
+      * Each trade has a purchase A slot, an optional purchase B slot, and a sale slot, each with its own item, count, and NBT data
+      * The purchase B slot can be cleared (set to empty)
+      * Opening the NBT editor for a trade item uses a "Save and Return" flow, so saving returns to the villager editor
 * Fancy text
   * A custom text format to make typing out complicated formatted text easier
   * Use `&` for color codes and other formatting (ex. `&cRed`, `&nUnderlined`) (see [Minecraft Wiki/Formatting codes](https://minecraft.wiki/w/Formatting_codes))
