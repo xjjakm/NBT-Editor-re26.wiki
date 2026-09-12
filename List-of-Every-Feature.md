@@ -59,6 +59,11 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Attributes (/factory attributes)
     * Server + OP
       * Allows you to edit the base attributes of entities
+  * Entity attributes (/factory entity_attributes)
+    * Server + OP
+      * Opens the entity attributes editor for the targeted entity
+      * Edit the entity's Health (current value and max health) and toggle No AI, Invulnerable, No Gravity, Silent, and Baby (only shown for growable mobs)
+      * Each toggle uses a three-state control: Keep leaves the NBT tag untouched, On writes the tag, and Off removes it (turning Baby off also grows the mob up by removing Age/AgeLocked)
   * Block states (/factory blockstates)
     * Server + OP
       * Allows you to edit the block states of placed blocks
@@ -79,6 +84,8 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Allows you to edit the name of blocks and entities
       * Has a toggle for CustomNameVisible on entities
   * Enchantments (/factory enchantments)
+    * Edit the enchantments on the item (one entry per enchantment, each with a level)
+    * Enchantments are picked from a searchable pop-up instead of a dropdown: type to filter by name or ID, enchantments applicable to the current item are highlighted pink, and entries show their localized display name followed by the ID (for example, `保护 (minecraft:protection)`)
   * Max (/factory max [cursed] [all] [\<level>])
     * Give lots of enchantments to an item at once
     * Cursed applies cursed enchantments
