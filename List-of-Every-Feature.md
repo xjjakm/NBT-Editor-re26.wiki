@@ -62,8 +62,11 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Entity attributes (/factory entity_attributes)
     * Server + OP
       * Opens the entity attributes editor for the targeted entity
-      * Edit the entity's Health (current value and max health) and toggle No AI, Invulnerable, No Gravity, Silent, and Baby (only shown for growable mobs)
-      * Each toggle uses a three-state control: Keep leaves the NBT tag untouched, On writes the tag, and Off removes it (turning Baby off also grows the mob up by removing Age/AgeLocked)
+      * **Entity editor**: Edit the entity's Health (current value and max health) and toggle No AI, Invulnerable, No Gravity, Silent, and Baby (only shown for growable mobs)
+      * **Spawn egg editor**: Open by running `/factory entity_attributes` while holding a spawn egg — lets you configure the spawn egg with all the same attribute toggles
+      * Each toggle uses a three-state control: *Keep* leaves the NBT tag untouched, *On* writes the tag, and *Off* removes it (turning Baby off also grows the mob up by removing Age/AgeLocked)
+      * Additional attributes (movement speed, attack damage, fall distance, absorption, air, fire immune, breathe underwater) are available as numeric inputs or boolean toggles
+      * The save button shows "Save Item" when editing a spawn egg and "Save Changes" when editing a live entity or block
   * Block states (/factory blockstates)
     * Server + OP
       * Allows you to edit the block states of placed blocks
@@ -165,6 +168,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Use the name field at the very top like an anvil. However, changing it to the item's default name will make it non-italic
     * The type field allows you to change between items (for example, changing a dirt block into a diamond)
     * The count field allows you to change the item stack's count
+    * **26.3+ Data Components**: Items use the new DataComponent system instead of legacy NBT tags. The editor shows a compound with `id`, `count`, and `components` keys. Most vanilla NBT tags (like `display`, `Enchantments`) are stored as Data Components inside the `components` section
     * The path field is non-standard; it uses a slash between every key (so instead of `display.Lore[0]`, you will see `display/Lore/0`)
     * The expand button shows a multi-line text field to make editing large values much easier
       * Clicking this while no tag is selected expands the entire compound or list you are currently viewing

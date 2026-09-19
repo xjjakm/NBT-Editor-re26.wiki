@@ -1,10 +1,16 @@
-# NBT Editor (26.2 fork)
+# NBT Editor (26.2 & 26.3 fork)
 
-This wiki documents this fork of [NBT Editor](https://github.com/mega12345mega/NBT-Editor) for Minecraft **26.2** (Fabric). It keeps the original mod's feature set and adds several extras:
+This wiki documents this fork of [NBT Editor](https://github.com/mega12345mega/NBT-Editor) for Minecraft **26.2** and **26.3** (Fabric). It keeps the original mod's feature set and adds several extras:
 
 * **Villager trade editor** in the factory
 * **Head database** with standalone `/headdb` (alias `/hdb`) commands
+* **Entity attributes editor** — edit entity Health, AI, Invulnerable, Motion, and more
+* **Spawn egg attributes** — configure spawn eggs with the same attribute toggles
 * Fixes for newer Minecraft versions
+
+# 26.3 Notes
+
+Minecraft 26.3 replaced the legacy NBT system with **DataComponents**. This mod reads and writes NBT through the official `ItemStack.CODEC` + `RegistryOps` pipeline, so it works correctly in both single-player and multi-player (unlike earlier reflection-based approaches that crashed on servers). Item NBT in the editor is represented as `{ id, count, components }` structure.
 
 # List of Every Feature
 
